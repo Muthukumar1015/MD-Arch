@@ -278,9 +278,20 @@
     text-align: center;
   }
 
+  .columnTitle {
+    font-size: var(--text-base);
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+  }
+
   .columnTitle::after {
     left: 50%;
     transform: translateX(-50%);
+    width: 30px;
+  }
+
+  .link {
+    font-size: var(--text-sm);
   }
 
   .link:hover {
@@ -292,6 +303,10 @@
     text-align: left;
   }
 
+  .contactIcon {
+    font-size: 1.25rem;
+  }
+
   .bottomContent {
     flex-direction: column;
     text-align: center;
@@ -301,5 +316,135 @@
     flex-wrap: wrap;
     justify-content: center;
     gap: 1rem 2rem;
+  }
+
+  .socialLink:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .mainFooter {
+    padding: 2.5rem 0 1.5rem;
+  }
+
+  .grid {
+    gap: 2rem;
+  }
+
+  .logoM,
+  .logoD {
+    font-size: 2.25rem;
+  }
+
+  .logoDivider {
+    height: 32px;
+  }
+
+  .logoStylesText {
+    font-size: 0.85rem;
+    letter-spacing: 0.25em;
+  }
+
+  .description {
+    font-size: var(--text-sm);
+    margin-bottom: 1.5rem;
+  }
+
+  .socialLink {
+    width: 40px;
+    height: 40px;
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .mainFooter {
+    padding: 2rem 0 1rem;
+  }
+
+  .grid {
+    gap: 1.5rem;
+  }
+
+  .logoM,
+  .logoD {
+    font-size: 2rem;
+  }
+
+  .logoDivider {
+    height: 28px;
+  }
+
+  .logoStylesText {
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+  }
+
+  .logoTagline {
+    font-size: 0.55rem;
+  }
+
+  .description {
+    font-size: var(--text-xs);
+    line-height: 1.7;
+  }
+
+  .columnTitle {
+    font-size: var(--text-sm);
+  }
+
+  .link {
+    font-size: var(--text-xs);
+  }
+
+  .linkList li {
+    margin-bottom: 0.5rem;
+  }
+
+  .contactItem {
+    margin-bottom: 1rem;
+    gap: 0.75rem;
+    font-size: var(--text-sm);
+  }
+
+  .contactIcon {
+    font-size: 1rem;
+  }
+
+  .bottomBar {
+    padding: 1rem 0;
+  }
+
+  .copyright {
+    font-size: var(--text-xs);
+  }
+
+  .bottomLinks {
+    gap: 0.75rem 1.5rem;
+  }
+
+  .bottomLink {
+    font-size: var(--text-xs);
+  }
+}
+
+@media (max-width: 360px) {
+  .logoM,
+  .logoD {
+    font-size: 1.75rem;
+  }
+
+  .logoDivider {
+    height: 24px;
+  }
+
+  .logoStylesText {
+    font-size: 0.65rem;
+  }
+
+  .socialLink {
+    width: 36px;
+    height: 36px;
   }
 }

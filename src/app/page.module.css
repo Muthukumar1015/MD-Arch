@@ -281,23 +281,41 @@
   .sectionTitle {
     font-size: var(--text-4xl);
   }
+
+  .projectsGrid {
+    gap: 2rem;
+  }
 }
 
 @media (max-width: 768px) {
+  .aboutSection,
+  .servicesSection,
+  .projectsSection {
+    padding: 4rem 0;
+  }
+
   .servicesGrid {
     grid-template-columns: 1fr;
+    gap: 1.5rem;
   }
 
   .sectionHeader {
-    margin-bottom: 3rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .sectionSubtitle {
+    font-size: var(--text-xs);
+    letter-spacing: 0.15em;
   }
 
   .sectionTitle {
     font-size: var(--text-3xl);
+    margin-bottom: 1rem;
   }
 
   .sectionDescription {
     font-size: var(--text-base);
+    line-height: 1.7;
   }
 
   .imageMain img {
@@ -308,6 +326,7 @@
     width: 180px;
     bottom: -30px;
     right: 20px;
+    border-width: 5px;
   }
 
   .imageSecondary img {
@@ -321,5 +340,261 @@
 
   .expNumber {
     font-size: var(--text-2xl);
+  }
+
+  .expText {
+    font-size: 0.65rem;
+  }
+
+  .aboutText {
+    font-size: var(--text-sm);
+    margin-bottom: 1rem;
+  }
+
+  .aboutFeatures {
+    margin: 2rem 0;
+    padding: 1.5rem 0;
+    gap: 1.25rem;
+  }
+
+  .feature {
+    gap: 1rem;
+  }
+
+  .featureIcon {
+    font-size: var(--text-xl);
+    min-width: 50px;
+  }
+
+  .feature h4 {
+    font-size: var(--text-base);
+  }
+
+  .feature p {
+    font-size: var(--text-xs);
+  }
+
+  .viewAllLink {
+    padding: 0.875rem 1.5rem;
+    font-size: var(--text-xs);
+  }
+
+  .viewAllLink:hover svg {
+    transform: none;
+  }
+
+  .sectionFooter {
+    margin-top: 2rem;
+  }
+
+  .projectsGrid {
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .aboutSection,
+  .servicesSection,
+  .projectsSection {
+    padding: 3rem 0;
+  }
+
+  .sectionHeader {
+    margin-bottom: 2rem;
+  }
+
+  .sectionTitle {
+    font-size: var(--text-2xl);
+  }
+
+  .sectionDescription {
+    font-size: var(--text-sm);
+  }
+
+  .aboutImages {
+    max-width: 100%;
+  }
+
+  .imageMain img {
+    height: 280px;
+  }
+
+  .imageSecondary {
+    width: 140px;
+    bottom: -20px;
+    right: 10px;
+    border-width: 4px;
+  }
+
+  .imageSecondary img {
+    height: 120px;
+  }
+
+  .experienceBadge {
+    left: 10px;
+    top: 20px;
+    padding: 0.75rem;
+  }
+
+  .expNumber {
+    font-size: var(--text-xl);
+  }
+
+  .expText {
+    font-size: 0.55rem;
+  }
+
+  .aboutFeatures {
+    margin: 1.5rem 0;
+    padding: 1rem 0;
+    gap: 1rem;
+  }
+
+  .featureIcon {
+    font-size: var(--text-lg);
+    min-width: 40px;
+  }
+
+  .aboutLink {
+    font-size: var(--text-xs);
+  }
+}
+
+@media (max-width: 480px) {
+  .aboutSection,
+  .servicesSection,
+  .projectsSection {
+    padding: 2.5rem 0;
+  }
+
+  .sectionHeader {
+    margin-bottom: 1.5rem;
+  }
+
+  .sectionSubtitle {
+    font-size: 0.65rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .sectionTitle {
+    font-size: var(--text-xl);
+  }
+
+  .sectionDescription {
+    font-size: var(--text-xs);
+    line-height: 1.6;
+  }
+
+  .imageMain img {
+    height: 220px;
+  }
+
+  .imageSecondary {
+    width: 110px;
+    bottom: -15px;
+    right: 5px;
+    border-width: 3px;
+  }
+
+  .imageSecondary img {
+    height: 90px;
+  }
+
+  .experienceBadge {
+    left: 5px;
+    top: 15px;
+    padding: 0.5rem;
+  }
+
+  .expNumber {
+    font-size: var(--text-lg);
+  }
+
+  .expText {
+    font-size: 0.5rem;
+  }
+
+  .aboutText {
+    font-size: var(--text-xs);
+  }
+
+  .aboutFeatures {
+    gap: 0.75rem;
+    margin: 1.25rem 0;
+    padding: 0.75rem 0;
+  }
+
+  .feature {
+    gap: 0.75rem;
+  }
+
+  .featureIcon {
+    font-size: var(--text-base);
+    min-width: 35px;
+  }
+
+  .feature h4 {
+    font-size: var(--text-sm);
+    margin-bottom: 0.125rem;
+  }
+
+  .feature p {
+    font-size: 0.65rem;
+    line-height: 1.5;
+  }
+
+  .aboutLink {
+    font-size: 0.65rem;
+  }
+
+  .viewAllLink {
+    width: 100%;
+    justify-content: center;
+    padding: 0.75rem 1.25rem;
+    font-size: 0.65rem;
+  }
+
+  .sectionFooter {
+    margin-top: 1.5rem;
+  }
+
+  .projectsGrid {
+    gap: 1rem;
+  }
+
+  .servicesGrid {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .sectionTitle {
+    font-size: var(--text-lg);
+  }
+
+  .imageMain img {
+    height: 180px;
+  }
+
+  .imageSecondary {
+    width: 90px;
+    border-width: 2px;
+  }
+
+  .imageSecondary img {
+    height: 70px;
+  }
+
+  .experienceBadge {
+    padding: 0.375rem;
+  }
+
+  .expNumber {
+    font-size: var(--text-base);
+  }
+
+  .viewAllLink {
+    padding: 0.625rem 1rem;
+    font-size: 0.6rem;
   }
 }

@@ -300,18 +300,44 @@
     padding-top: 80px;
   }
 
+  .subtitle {
+    font-size: var(--text-xs);
+    letter-spacing: 0.2em;
+    margin-bottom: 1rem;
+  }
+
   .description {
     font-size: var(--text-base);
+    margin-bottom: 2rem;
+    line-height: 1.7;
   }
 
   .buttons {
     flex-direction: column;
     align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .primaryBtn {
+    padding: 0.875rem 1.75rem;
+    font-size: var(--text-xs);
+  }
+
+  .secondaryBtn {
+    font-size: var(--text-xs);
+  }
+
+  .playIcon {
+    width: 50px;
+    height: 50px;
+    font-size: 1.25rem;
   }
 
   .stats {
     flex-wrap: wrap;
     gap: 2rem;
+    margin-top: 3rem;
+    padding-top: 1.5rem;
   }
 
   .stat {
@@ -320,6 +346,10 @@
 
   .statNumber {
     font-size: var(--text-2xl);
+  }
+
+  .statLabel {
+    font-size: var(--text-xs);
   }
 
   .indicators {
@@ -335,14 +365,175 @@
   }
 }
 
+@media (max-width: 640px) {
+  .hero {
+    min-height: 550px;
+    height: auto;
+    padding-bottom: 4rem;
+  }
+
+  .content {
+    padding-top: 100px;
+  }
+
+  .textContent {
+    max-width: 100%;
+  }
+
+  .title {
+    font-size: clamp(1.75rem, 8vw, 2.5rem);
+    margin-bottom: 1rem;
+  }
+
+  .description {
+    font-size: var(--text-sm);
+    margin-bottom: 1.5rem;
+  }
+
+  .stats {
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .stat {
+    min-width: 100px;
+  }
+
+  .statNumber {
+    font-size: var(--text-xl);
+  }
+
+  .indicators {
+    bottom: 1.5rem;
+    gap: 0.75rem;
+  }
+
+  .indicator {
+    width: 30px;
+    height: 3px;
+  }
+}
+
 @media (max-width: 480px) {
+  .hero {
+    min-height: 500px;
+  }
+
+  .content {
+    padding-top: 80px;
+  }
+
+  .subtitle {
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    margin-bottom: 0.75rem;
+  }
+
+  .title {
+    font-size: clamp(1.5rem, 7vw, 2rem);
+    line-height: 1.2;
+  }
+
+  .description {
+    font-size: var(--text-xs);
+    line-height: 1.6;
+  }
+
+  .buttons {
+    gap: 0.875rem;
+  }
+
+  .primaryBtn {
+    padding: 0.75rem 1.25rem;
+    font-size: 0.65rem;
+    gap: 0.5rem;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .primaryBtn svg {
+    font-size: 1rem;
+  }
+
+  .primaryBtn:hover {
+    transform: none;
+  }
+
+  .secondaryBtn {
+    font-size: 0.65rem;
+    gap: 0.75rem;
+  }
+
+  .playIcon {
+    width: 44px;
+    height: 44px;
+    font-size: 1rem;
+  }
+
+  .secondaryBtn:hover .playIcon {
+    transform: none;
+  }
+
   .stats {
     justify-content: space-between;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    padding-top: 1rem;
   }
 
   .stat {
     min-width: auto;
     flex: 1;
     text-align: center;
+  }
+
+  .statNumber {
+    font-size: var(--text-lg);
+  }
+
+  .statLabel {
+    font-size: 0.6rem;
+    letter-spacing: 0.05em;
+  }
+
+  .indicators {
+    bottom: 1rem;
+    gap: 0.5rem;
+  }
+
+  .indicator {
+    width: 24px;
+    height: 2px;
+  }
+}
+
+@media (max-width: 360px) {
+  .hero {
+    min-height: 480px;
+  }
+
+  .title {
+    font-size: 1.375rem;
+  }
+
+  .description {
+    font-size: 0.75rem;
+  }
+
+  .primaryBtn {
+    padding: 0.625rem 1rem;
+    font-size: 0.6rem;
+  }
+
+  .stats {
+    gap: 0.5rem;
+  }
+
+  .statNumber {
+    font-size: var(--text-base);
+  }
+
+  .statLabel {
+    font-size: 0.55rem;
   }
 }

@@ -17,22 +17,22 @@ const contactInfo = [
   {
     icon: HiOutlinePhone,
     title: 'Call Us',
-    details: ['8148835997'],
-    link: 'tel:+919876543210',
+    details: ['+91 8148835997'],
+    link: 'tel:+918148835997',
     linkText: 'Call Now',
   },
   {
     icon: HiOutlineMail,
     title: 'Email Us',
-    details: ['hello@mdstyles.in', 'designs@mdstyles.in'],
-    link: 'mailto:hello@mdstyles.in',
+    details: ['info@mdarchitect.in', 'design@mdarchitect.in'],
+    link: 'mailto:info@mdarchitect.in',
     linkText: 'Send Email',
   },
   {
     icon: FaWhatsapp,
     title: 'WhatsApp',
-    details: ['8148835997'],
-    link: 'https://wa.me/919876543210',
+    details: ['+91 8148835997'],
+    link: 'https://wa.me/918148835997',
     linkText: 'Chat Now',
   },
   {
@@ -186,7 +186,7 @@ export default function ContactPage() {
                 <h3>Connect With Us</h3>
                 <p>Follow us on social media for design inspiration and updates.</p>
                 <div className={styles.socialLinks}>
-                  <a href="https://wa.me/919876543210" className={styles.socialLink} target="_blank" rel="noopener noreferrer">
+                  <a href="https://wa.me/918148835997" className={styles.socialLink} target="_blank" rel="noopener noreferrer">
                     <FaWhatsapp />
                     <span>WhatsApp</span>
                   </a>
@@ -204,11 +204,11 @@ export default function ContactPage() {
               <div className={styles.quickContactCard}>
                 <h3>Quick Contact</h3>
                 <p>Prefer to talk directly? We're just a call away!</p>
-                <a href="tel:+919876543210" className={styles.quickCallBtn}>
+                <a href="tel:+918148835997" className={styles.quickCallBtn}>
                   <HiOutlinePhone />
-                  Call 8148835997
+                  Call +91 8148835997
                 </a>
-                <a href="https://wa.me/919876543210" className={styles.whatsappBtn} target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/918148835997" className={styles.whatsappBtn} target="_blank" rel="noopener noreferrer">
                   <FaWhatsapp />
                   Chat on WhatsApp
                 </a>
