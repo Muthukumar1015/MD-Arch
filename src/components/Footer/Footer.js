@@ -5,13 +5,6 @@ import {
   HiOutlineMail,
   HiOutlinePhone
 } from 'react-icons/hi';
-import {
-  FaFacebookF,
-  FaTwitter,
-  FaInstagram,
-  FaLinkedinIn,
-  FaPinterestP
-} from 'react-icons/fa';
 import styles from './Footer.module.css';
 
 const quickLinks = [
@@ -32,13 +25,6 @@ const services = [
   'Project Management',
 ];
 
-const socialLinks = [
-  { icon: FaFacebookF, href: '#', label: 'Facebook' },
-  { icon: FaTwitter, href: '#', label: 'Twitter' },
-  { icon: FaInstagram, href: '#', label: 'Instagram' },
-  { icon: FaLinkedinIn, href: '#', label: 'LinkedIn' },
-  { icon: FaPinterestP, href: '#', label: 'Pinterest' },
-];
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -65,18 +51,6 @@ export default function Footer() {
                 A fresh, young architecture studio bringing innovative design solutions
                 and modern perspectives to transform your dream spaces into reality.
               </p>
-              <div className={styles.socialLinks}>
-                {socialLinks.map((social) => (
-                  <a
-                    key={social.label}
-                    href={social.href}
-                    className={styles.socialLink}
-                    aria-label={social.label}
-                  >
-                    <social.icon />
-                  </a>
-                ))}
-              </div>
             </div>
 
             {/* Quick Links */}
@@ -114,15 +88,15 @@ export default function Footer() {
                 <li className={styles.contactItem}>
                   <HiOutlinePhone className={styles.contactIcon} />
                   <div>
-                    <p>8148835997</p>
+                    <p>+91 8148835997</p>
                     <p>WhatsApp Available</p>
                   </div>
                 </li>
                 <li className={styles.contactItem}>
                   <HiOutlineMail className={styles.contactIcon} />
                   <div>
-                    <p>hello@mdstyles.in</p>
-                    <p>designs@mdstyles.in</p>
+                    <p>info@mdarchitect.in</p>
+                    <p>design@mdarchitect.in</p>
                   </div>
                 </li>
               </ul>
